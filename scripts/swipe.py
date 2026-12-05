@@ -42,7 +42,7 @@ def main(argv=None):
     text = "\n".join(lines)
 
     # Write output - handle bare filenames safely
-    out_path = args.out
+    out_path = args.out if args.out else "swipe.md"
     out_dir = os.path.dirname(out_path)
     if out_dir:
         os.makedirs(out_dir, exist_ok=True)
